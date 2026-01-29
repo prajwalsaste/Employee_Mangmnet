@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd" id="WebApp_ID" version="5.0">
+  <display-name>Emplyee_Mangment</display-name>
+  <welcome-file-list>
+  
+    <welcome-file>Dashbord.jsp</welcome-file>
+    
+  </welcome-file-list>
+  
+  <servlet>
+  <servlet-name>Register</servlet-name>
+  <servlet-class>com.emp.RegisterController.RegisterEmployeeController</servlet-class>
+
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>Register</servlet-name>
+  <url-pattern>/UserReg</url-pattern>
+  </servlet-mapping>
+ <servlet>
+    <servlet-name>SelectEmployee</servlet-name>
+    <servlet-class>com.emp.RegisterController.SelectEmployee</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SelectEmployee</servlet-name>
+    <url-pattern>/viewEmployee</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>UpdateEmployee</servlet-name>
+<servlet-class>com.emp.RegisterController.UpdateController</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>UpdateEmployee</servlet-name>
+<url-pattern>/update</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+<servlet-name>DeleteEmpRecord</servlet-name>
+<servlet-class>com.emp.RegisterController.DeletController</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>DeleteEmpRecord</servlet-name>
+<url-pattern>/delete</url-pattern>
+</servlet-mapping>
+  
+  <servlet>
+  <servlet-name>SelectAll</servlet-name>
+  <servlet-class>com.emp.RegisterController.SelectAllEmp</servlet-class>
+    </servlet>
+ <servlet-mapping>
+   <servlet-name>SelectAll</servlet-name>
+   <url-pattern>/AllEmp</url-pattern>
+  </servlet-mapping>
+
+  
+  
+  
+  
+  
+  
+  
+  
+</web-app>
